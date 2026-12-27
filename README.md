@@ -41,7 +41,7 @@ Sou Desenvolvedora Full Stack em formação e Líder de Inventário, apaixonada 
 ### 🌐 Vamos nos conectar
 
 <div> 
-  <a href="https://www.linkedin.com/in/natasha-m-460719316/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/natasha-m-46079316/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
   <a href="mailto:natashamassetti@gmail.com"><img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
   <a href="https://discord.gg/NBkfYtPuDU" target="_blank"><img src="https://img.shields.io/badge/Discord-7289DA?style=for-the-badge&logo=discord&logoColor=white"></a> 
 </div>
